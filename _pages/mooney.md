@@ -18,6 +18,6 @@ We also used 7T fMRI to demonstrate that object invariance properties emerge wit
 
 This work was done in collaboration with two other PhD students, Jonathan Shor and Xujin "Chris" Liu. Using iEEG recordings, Jonathan showed that learned Mooney image tuning to the grayscale image representation emerges earliest in the HLVC, supporting the notion that prior knowledge emanates from the HLVC to other region via feedback processing. And, Chris built a phenomenal neural network model combining visual transformers with top-down connections. The model not only recapitulated human behavior during the Mooney task, but also isolated the prior memory component as a module within the model—and strikingly, this predicted human HLVC activity during a previously published Mooney fMRI task (Gonzalez-Garcia, et. al. eLife. 2018). It was one of the most fun collaboration projects, and we’re excited to share this with the world!
 
-To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x): 
+To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x).
 
 <img src="images/grayscale.bmp" alt="Gray">
