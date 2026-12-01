@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="https://github.com/ahachisuka/ahachisuka.github.io/tree/master/images/mooney.bmp"
-       alt="Mooney"
-       width="300">
+  <img src="{{ '/images/mooney.bmp' | relative_url }}" width="300">
 </div>
 
 
@@ -33,7 +31,5 @@ To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711
 
 
 <div align="center">
-  <img src="https://github.com/ahachisuka/ahachisuka.github.io/tree/master/images/grayscale.bmp"
-       alt="Grayscale"
-       width="300">
+  <img src="{{ '/images/grayscale.bmp' | relative_url }}" width="300">
 </div>
