@@ -12,8 +12,8 @@ Prior knowledge powerfully shapes how we see the world. But what are their repre
 
 We investigated this question using a one-shot perceptual learning paradigm with Mooney images, where prior knowledge representations are empirically tractable. Mooney images are two-toned images that are ambiguous at first glance. But upon seeing the corresponding clear grayscale image, just once, our conscious experience of seeing the Mooney image dramatically changes. Hence, the “one-shot” nature of this perceptual learning paradigm.
 
-Try it for yourself! Scroll to the bottom to see the clear version of the image.
-Upon seeing the clear image, the originally splotchy black-and-white image should transform into an image of a dog.
+Try it for yourself! First, see if you can recognize the image at the top. Then, scroll to the bottom to see the clear version of the image.
+Upon seeing the clear image, you should now see what's in the originally splotchy black-and-white image!
 
 Evidently, something striking is happening in our brains after we perceive the grayscale image. But where is this perceptual experience stored? To answer this question, we first took a psychophysics approach: using numerous unique Mooney images, a new image for every trial, we manipulated the grayscale image in different ways -- altering its size, position, or orientation. Then, we tested whether the corresponding Mooney image could still be learned.
 
