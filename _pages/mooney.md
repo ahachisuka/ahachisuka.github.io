@@ -23,7 +23,7 @@ The manipulations we used paralleled the invariance properties of object represe
 
 If the learning effect (“aha!” moments) persists even when the grayscale images are manipulated, then it would suggest that priors are invariant to orientation/position/size changes and likely rely on representations stored within the HLVC. Conversely, if learning is abolished, then it would suggest that priors are dependent on representational formats in early visual regions.
 
-We observed invariance to size and partial invariance to rotations, inversions, and position changes, which pointed to the HLVC as the candidate storage site. (Partial invariance means there was a decrease in performance compared to the original trials, but still above the catch trial performance – indeed, relying on a mixture of viewpoint specific and invariant representational formats, characteristic of HLVC.)
+We observed *invariance* to size and *partial invariance* to rotations, inversions, and position changes, which pointed to the HLVC as the candidate storage site. (*Partial invariance* means there was a decrease in performance compared to the original trials, but still above the catch trial performance – indeed, relying on a mixture of viewpoint specific and invariant representational formats, characteristic of HLVC.)
 
 We also used 7T fMRI to demonstrate that object invariance properties emerge within the high-level visual cortex (HLVC) in humans, paralleling the previous non-human primate neurophysiology study. To this end, we passively showed participants a subset of the grayscale images under the manipulation conditions, found that the HLVC showed greatest similarity in representation amongst the same images, regardless of the manipulation.
 
