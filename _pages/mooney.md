@@ -1,9 +1,8 @@
 <div style="text-align: center;">
-    <img src="{{ '/images/mooney.bmp' | relative_url }}"
-         alt="Mooney"
-         width="300">
+  <img src="../images/mooney.bmp"
+       alt="Mooney"
+       width="300">
 </div>
-
 
 Prior knowledge powerfully shapes how we see the world. But what are their representational formats and where are they stored? And, what kinds of neurocomputational mechanisms underly this phenomenon?
 
@@ -28,7 +27,7 @@ To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711
 
 
 <div style="text-align: center;">
-    <img src="{{ '/images/grayscale.bmp' | relative_url }}"
-         alt="Grayscale"
-         width="300">
+  <img src="../images/grayscale.bmp"
+       alt="Grayscale"
+       width="300">
 </div>
