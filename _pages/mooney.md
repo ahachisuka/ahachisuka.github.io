@@ -4,6 +4,8 @@
        width="300">
 </div>
 
+**Neural and computational mechanisms underlying one-shot perceptual learning in humans**
+
 Prior knowledge powerfully shapes how we see the world. But what are their representational formats and where are they stored? And, what kinds of neurocomputational mechanisms underly this phenomenon?
 
 We investigated this question using a one-shot perceptual learning paradigm with Mooney images, where prior knowledge representations are empirically tractable. Mooney images are two-toned images that are ambiguous at first glance. But upon seeing the corresponding clear grayscale image, just once, our conscious experience of seeing the Mooney image dramatically changes. Hence, the “one-shot” nature of this perceptual learning paradigm.
