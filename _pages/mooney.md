@@ -1,4 +1,4 @@
-<div style="text-align: center;">
+<div align="center">
   <img src="../images/mooney.bmp"
        alt="Mooney"
        width="300">
@@ -26,7 +26,7 @@ This work was done in collaboration with two other PhD students, Jonathan Shor a
 To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x).
 
 
-<div style="text-align: center;">
+<div align="center">
   <img src="../images/grayscale.bmp"
        alt="Grayscale"
        width="300">
