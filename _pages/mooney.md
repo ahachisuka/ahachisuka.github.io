@@ -1,8 +1,8 @@
-
-<img src="{{ '/images/mooney.bmp' | relative_url }}" width="300">
-
-
-
+<div align="center">
+  <img src="https://ahachisuka.github.io/images/mooney.bmp"
+       alt="Mooney"
+       width="300">
+</div>
 
 <h1 style="text-align: center; font-size: 32px;">
   Neural and computational mechanisms underlying one-shot perceptual learning in humans
@@ -30,6 +30,10 @@ This work was done in collaboration with two other PhD students, Jonathan Shor a
 To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x).
 
 
+<div align="center">
+  <img src="https://ahachisuka.github.io/images/grayscale.bmp"
+       alt="Grayscale"
+       width="300">
+</div>
 
-<img src="{{ '/images/grayscale.bmp' | relative_url }}" width="300">
 
