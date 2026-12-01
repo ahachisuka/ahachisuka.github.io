@@ -1,5 +1,8 @@
-![Mooney](../images/mooney.bmp)
-
+<div style="text-align: center;">
+    <img src="{{ '/images/mooney' | relative_url }}"
+         alt="Mooney"
+         width="300">
+</div>
 Prior knowledge powerfully shapes how we see the world. But what are their representational formats and where are they stored? And, what kinds of neurocomputational mechanisms underly this phenomenon?
 We investigated this question using a one-shot perceptual learning paradigm with Mooney images, where prior knowledge representations are empirically tractable. Mooney images are two-toned images that are ambiguous at first glance. But upon seeing the corresponding clear grayscale image, just once, our conscious experience of seeing the Mooney image dramatically changes. Hence, the “one-shot” nature of this perceptual learning paradigm.
 Try it for yourself: scroll to the bottom to see the clear version of the image.
@@ -20,4 +23,8 @@ This work was done in collaboration with two other PhD students, Jonathan Shor a
 
 To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x).
 
-![Grayscale](../images/grayscale.bmp)
+<div style="text-align: center;">
+    <img src="{{ '/images/grayscale' | relative_url }}"
+         alt="Grayscale"
+         width="300">
+</div>
