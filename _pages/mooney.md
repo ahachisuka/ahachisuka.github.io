@@ -4,7 +4,11 @@
        width="300">
 </div>
 
-**Neural and computational mechanisms underlying one-shot perceptual learning in humans**
+
+
+<h1 style="text-align: center; font-size: 40px;">
+  **Neural and computational mechanisms underlying one-shot perceptual learning in humans**
+</h1>
 
 Prior knowledge powerfully shapes how we see the world. But what are their representational formats and where are they stored? And, what kinds of neurocomputational mechanisms underly this phenomenon?
 
