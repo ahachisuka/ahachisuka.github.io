@@ -16,6 +16,6 @@ We also incorporated unique image manipulations that probe the feedforward (neur
 
 We found that in the EEG activity, the conscious perception proceeds in a basic to superordinate sequence (e.g., racoon then animal), where the late-stage superordinate category representation that emerges during recurrence takes on a more abstracted format that's disentangled from low level features. By contrast, EEG activity corresponding to an unconscious experience of the object resulted only in early superordinate category representation, much like the original "unconscious inference” prediction by von Helmholtz. Together, these results characterize how the unfolding of category information in neural activity is linked to awareness. 
 
-Read the paper [here](https://www.jneurosci.org/content/46/46/e0843262026) for more details!
+Read the paper [here](https://www.jneurosci.org/content/46/46/e0843262026)!
 
 [Return to home](/)
