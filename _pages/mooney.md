@@ -29,6 +29,7 @@ This work was done in collaboration with two other PhD students, Jonathan Shor a
 
 To read our paper, [click here](https://www.nature.com/articles/s41467-026-68711-x).
 
+[Return to home](/)
 
 <div align="center">
   <img src="https://ahachisuka.github.io/images/grayscale.bmp"
