@@ -25,7 +25,7 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Ayaka Hachisuka"
-  pronouns         : # example: "she/her"  
+  pronouns         : "she/her"  
   bio              : "Neuroscience PhD Candidate"
   location         : "New York, NY"
   employer         : "NYU Grossman School of Medicine"
