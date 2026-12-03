@@ -22,9 +22,11 @@ Email: ah5385 [at] nyu [dot] edu.
 **Publications**
 
 Hachisuka A\*, Shor JD\*, Liu XC\*, Friedman D, Dugan P, Saez I, Panov FE, Doye W, Devinsky O, Oermann EK, He BJ. Neural and computational mechanisms underlying one-shot perceptual learning in humans. Nature Communications (2026).
+
 [Paper](https://www.nature.com/articles/s41467-026-68711-x)  //  [Summary](/mooney.md)
 
 Hachisuka A\*, Baumgarten TJ\*, Spector D, Koenig L, He BJ. Probing the neural geometry of conscious object perception in time. Journal of Neuroscience (2026). 
+
 [Paper](https://www.jneurosci.org/content/46/46/e0843262026)  //  [Preprint](https://www.biorxiv.org/content/10.64898/2026.10.13.758543v1.article-metrics) //  [Summary](/category_eeg.md)
 
 \* denotes equal contribution.
