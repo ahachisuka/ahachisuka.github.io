@@ -2,6 +2,13 @@
   Probing the Neural Geometry of Conscious Object Perception in Time
 </h1>
 
+<p style="font-size: 0.85em; color: #666;">
+By: Ayaka Hachisuka<br>
+Nov. 18, 2026<br><br>
+<strong>Original research:</strong> Hachisuka A*, Baumgarten TJ*, Spector D, Koenig L, He BJ. Probing the neural geometry of conscious object perception in time. Journal of Neuroscience (2026).
+</p>
+---
+
 How do object category representations unfold across time in our conscious awareness? 
 
 At first, this might seem like a perplexing question, because vision subjectively feels so instantaneous. When you come across a racoon nonchalantly digging through trash bins, you probably think to yourself, “a racoon!” and probably not, “animal,” especially if you have gotten a good look at him. This is exactly what a classic paper (Rosch, 1976) showed – that the common name of the object, also called “basic category” comes to mind most quickly and effortlessly.
