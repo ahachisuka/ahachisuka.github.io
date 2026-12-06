@@ -8,13 +8,11 @@
   Neural and computational mechanisms underlying one-shot perceptual learning in humans
 </h1>
 
-<p style="font-size: 0.85em; color: #666;">
-By: Ayaka Hachisuka
-  
-Feb. 4, 2026
-
+<small>
+By: Ayaka Hachisuka<br>
+Feb. 4, 2026<br><br>
 <strong>Original research:</strong> Hachisuka A*, Shor JD*, Liu XC*, Friedman D, Dugan P, Saez I, Panov FE, Doye W, Devinsky O, Oermann EK, He BJ. Neural and computational mechanisms underlying one-shot perceptual learning in humans. Nature Communications (2026).
-</p>
+</small>
 
 ---
 
