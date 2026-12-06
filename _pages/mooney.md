@@ -3,7 +3,7 @@
        alt="Mooney"
        width="300">
 </div>
-
+<br>
 <h1 style="text-align: center; font-size: 32px;">
   Neural and computational mechanisms underlying one-shot perceptual learning in humans
 </h1>
