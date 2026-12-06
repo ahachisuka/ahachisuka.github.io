@@ -10,8 +10,13 @@
 
 <p style="font-size: 0.85em; color: #666;">
 By: Ayaka Hachisuka
-<strong>Original paper: Hachisuka A*, Shor JD*, Liu XC*, Friedman D, Dugan P, Saez I, Panov FE, Doye W, Devinsky O, Oermann EK, He BJ. Neural and computational mechanisms underlying one-shot perceptual learning in humans. Nature Communications (2026).</strong>
+  
+Feb. 4, 2026
+
+<strong>Original research:</strong> Hachisuka A*, Shor JD*, Liu XC*, Friedman D, Dugan P, Saez I, Panov FE, Doye W, Devinsky O, Oermann EK, He BJ. Neural and computational mechanisms underlying one-shot perceptual learning in humans. Nature Communications (2026).
 </p>
+
+---
 
 Prior knowledge powerfully shapes how we see the world. But what are their representational formats and where are they stored? And, what kinds of neurocomputational mechanisms underly this phenomenon?
 
