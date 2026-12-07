@@ -5,7 +5,7 @@
 <p style="font-size: 0.85em; color: #666;">
 By: Ayaka Hachisuka<br>
 Nov. 18, 2026<br><br>
-<strong>Original research:</strong> Hachisuka A*, Baumgarten TJ*, Spector D, Koenig L, He BJ. Probing the neural geometry of conscious object perception in time. Journal of Neuroscience (2026).
+<strong>Paper:</strong> Hachisuka A*, Baumgarten TJ*, Spector D, Koenig L, He BJ. Probing the neural geometry of conscious object perception in time. Journal of Neuroscience (2026).
 </p>
 ---
 
