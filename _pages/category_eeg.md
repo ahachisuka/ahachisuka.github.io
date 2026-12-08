@@ -19,10 +19,16 @@ In this study, we use high-density EEG to adjudicate between the two possibiliti
 
 To dissociate category perception and the corresponding perceptual awareness level, we use a threshold-level object perception task, where we titrate the image contrast to a low enough value such that participants sometimes see and recognize the stimulus, and sometimes not. The main advantage of this approach, commonly used in conscious perception studies, is that we can show the same physically identical stimulus on each trial, while obtaining a range of subjective experiences and corresponding category identification. 
 
-We also incorporated unique image manipulations that probe the feedforward (neural processing from the retina, straight through the visual regions) and recurrent neural activity (neural processing that gets relayed back and forth across brain regions), while recording their neural activity with EEG. (Side note, for the latter manipulation, we use a modified version of the classic Object-Substitution Mask (OSM) – a unique visual masking approach that leaves the feedforward process largely intact while selectively disrupting the recurrent process – see the supplementary document for details!)
+We also incorporated unique image manipulations that probe the feedforward (neural processing from the retina, straight through the visual regions) and recurrent neural activity (neural processing that gets relayed back and forth across brain regions), while recording their neural activity with EEG. (For the latter manipulation, we use a modified version of the classic Object-Substitution Mask (OSM) – a unique visual masking approach that leaves the feedforward process largely intact while selectively disrupting the recurrent process – see the [supplementary document](https://www.biorxiv.org/content/10.64898/2026.10.13.758543v1.supplementary-material) for details!)
 
 We found that in the EEG activity, the conscious perception proceeds in a basic to superordinate sequence (e.g., racoon then animal), where the late-stage superordinate category representation that emerges during recurrence takes on a more abstracted format that's disentangled from low level features. By contrast, EEG activity corresponding to an unconscious experience of the object resulted only in early superordinate category representation, much like the original "unconscious inference” prediction by von Helmholtz. Together, these results characterize how the unfolding of category information in neural activity is linked to awareness. 
 
-Read the paper [here](https://www.jneurosci.org/content/46/46/e0843262026)!
+Read the paper [here](https://www.jneurosci.org/content/46/46/e0843262026).
+
+<p style="font-size: 0.65em; color: #665;">
+<br>
+<em>This blog post was inspired by a Science Communications workshop at NYU, led by <a href="https://casw.org/people/robin-lloyd/">Robin Lloyd</a>. A huge thank you to Robin & classmates who provided feedback on the initial draft!</em>
+</p>
+<br>
 
 [Return to home](/)
