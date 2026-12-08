@@ -25,10 +25,8 @@ We found that in the EEG activity, the conscious perception proceeds in a basic 
 
 Read the paper [here](https://www.jneurosci.org/content/46/46/e0843262026).
 
-<p style="font-size: 0.65em; color: #665;">
-<br>
+<p style="font-size: 0.85em; color: #665;">
 <em>This blog post was inspired by a Science Communications workshop at NYU, led by <a href="https://casw.org/people/robin-lloyd/">Robin Lloyd</a>. A huge thank you to Robin & classmates who provided feedback on the initial draft!</em>
 </p>
-<br>
 
 [Return to home](/)
